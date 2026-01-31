@@ -1,0 +1,26 @@
+{
+  "name": "@kkesahvv18/websocket-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kkeshavv18/sportz.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/kkeshavv18/sportz/issues"
+  },
+  "homepage": "https://github.com/kkeshavv18/sportz#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
